@@ -1,5 +1,9 @@
 # <img src="data/io.github.aula_f87.Control.svg" width="40" align="top" alt=""> AULA F87 Control (Rust)
 
+[![Quality Gate](https://sonarcloud.io/api/project_badges/measure?project=Radiance-Philippines_aula-f87-control-rs&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=Radiance-Philippines_aula-f87-control-rs)
+[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=Radiance-Philippines_aula-f87-control-rs&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=Radiance-Philippines_aula-f87-control-rs)
+[![Scanned by Aikido](https://img.shields.io/badge/security-scanned%20by%20Aikido-6551F5)](https://www.aikido.dev)
+
 [![CI](https://github.com/RadianceADM/aula-f87-control-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/RadianceADM/aula-f87-control-rs/actions/workflows/ci.yml)
 [![crates.io](https://img.shields.io/crates/v/aula-f87-control)](https://crates.io/crates/aula-f87-control)
 [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
